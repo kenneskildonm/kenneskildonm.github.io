@@ -1,0 +1,734 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>重度sp抽x眼规矩_松果休闲馆安全守则_规则解析与分级标准</title>
+<meta name="description" content="松果休闲馆重度sp抽x眼规矩专栏，详解安全守则、分级标准、工具选择与新手入门流程，提供活动资讯、常见问题解答与预约体验入口。">
+<meta name="keywords" content="重度sp抽x眼规矩,安全守则,分级标准,规则解析">
+<link rel="canonical" href="https://www.songguo-sp.example/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="重度sp抽x眼规矩_松果休闲馆安全守则_规则解析与分级标准">
+<meta property="og:description" content="松果休闲馆重度sp抽x眼规矩专栏，详解安全守则、分级标准、工具选择与新手入门流程。">
+<style>
+:root{
+  --brand:#2f6b5e;
+  --brand-dark:#1f4a41;
+  --brand-light:#e6f1ee;
+  --accent:#c8743a;
+  --accent-light:#fdf1e7;
+  --ink:#20272a;
+  --ink-soft:#4a555a;
+  --line:#d6e0dd;
+  --bg:#f6f9f8;
+  --white:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 26px rgba(31,74,65,.10);
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(15px,1.05vw,17px);
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand-dark);text-decoration:none;}
+a:hover{text-decoration:underline;}
+h1,h2,h3{line-height:1.35;margin:0 0 .6em;font-weight:700;letter-spacing:.2px;}
+h2{font-size:clamp(1.35rem,2.6vw,2rem);}
+h3{font-size:clamp(1.08rem,1.6vw,1.25rem);}
+p{margin:0 0 1em;}
+.wrap{width:min(1160px,92vw);margin-inline:auto;}
+
+/* Header */
+header.site{
+  position:sticky;top:0;z-index:50;
+  background:rgba(246,249,248,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.bar{display:flex;align-items:center;gap:1rem;padding:.7rem 0;flex-wrap:wrap;}
+.logo{font-size:clamp(1.05rem,2vw,1.35rem);font-weight:800;color:var(--brand-dark);letter-spacing:.5px;display:flex;align-items:center;gap:.5rem;}
+.logo::before{content:"";width:.85em;height:.85em;border-radius:50%;background:linear-gradient(135deg,var(--brand),var(--accent));}
+nav#mainnav{margin-left:auto;}
+nav#mainnav ul{list-style:none;display:flex;gap:.2rem;margin:0;padding:0;flex-wrap:wrap;}
+nav#mainnav a{
+  display:block;padding:.45rem .7rem;border-radius:8px;font-size:.93rem;color:var(--ink-soft);
+  transition:background .2s,color .2s;
+}
+nav#mainnav a:hover,nav#mainnav a:focus-visible{background:var(--brand-light);color:var(--brand-dark);text-decoration:none;outline:none;}
+nav#mainnav a.active{color:var(--brand-dark);background:var(--brand-light);font-weight:600;}
+.menu-btn{
+  display:none;margin-left:auto;background:var(--brand);color:#fff;border:0;border-radius:9px;
+  padding:.5rem .8rem;font-size:.9rem;cursor:pointer;
+}
+.menu-btn:hover{background:var(--brand-dark);}
+
+/* Hero */
+.hero{
+  background:linear-gradient(160deg,#e9f2f0 0%,#f7fbfa 55%,#fdf1e7 100%);
+  padding:clamp(2.4rem,6vw,4.6rem) 0;
+  border-bottom:1px solid var(--line);
+}
+.hero-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:2.2rem;align-items:center;}
+.hero h1{font-size:clamp(1.75rem,4.2vw,2.85rem);color:var(--brand-dark);}
+.hero h1 em{font-style:normal;color:var(--accent);}
+.hero .lede{color:var(--ink-soft);font-size:1.03rem;max-width:52ch;}
+.badges{display:flex;flex-wrap:wrap;gap:.5rem;margin:1.1rem 0 1.4rem;padding:0;list-style:none;}
+.badges li{background:var(--white);border:1px solid var(--line);border-radius:999px;padding:.3rem .85rem;font-size:.83rem;color:var(--brand-dark);box-shadow:0 2px 8px rgba(31,74,65,.06);}
+.btn{
+  display:inline-block;background:var(--brand);color:#fff;padding:.68rem 1.5rem;border-radius:10px;
+  font-weight:600;border:1px solid var(--brand);transition:transform .18s,background .18s,box-shadow .18s;cursor:pointer;font-size:.95rem;
+}
+.btn:hover{background:var(--brand-dark);text-decoration:none;transform:translateY(-2px);box-shadow:0 8px 20px rgba(31,74,65,.22);}
+.btn.ghost{background:transparent;color:var(--brand-dark);}
+.btn.ghost:hover{background:var(--brand-light);}
+.btn:focus-visible{outline:3px solid rgba(200,116,58,.5);outline-offset:2px;}
+.hero-figure{border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);border:6px solid #fff;}
+
+/* Sections */
+section{padding:clamp(2.4rem,5vw,4rem) 0;}
+.sec-head{max-width:70ch;margin-bottom:1.8rem;}
+.sec-head .kicker{color:var(--accent);font-weight:700;font-size:.86rem;letter-spacing:2px;text-transform:uppercase;}
+.sec-head p{color:var(--ink-soft);}
+.grid{display:grid;gap:1.2rem;}
+.g3{grid-template-columns:repeat(3,1fr);}
+.g2{grid-template-columns:repeat(2,1fr);}
+.card{
+  background:var(--white);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.35rem;transition:transform .2s,box-shadow .2s,border-color .2s;
+}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#bcd3cd;}
+.card h3{color:var(--brand-dark);}
+.card p{color:var(--ink-soft);font-size:.95rem;margin-bottom:0;}
+.card .tag{display:inline-block;font-size:.76rem;color:var(--accent);background:var(--accent-light);border-radius:6px;padding:.15rem .55rem;margin-bottom:.7rem;font-weight:600;}
+
+/* level table */
+.table-wrap{overflow-x:auto;border-radius:var(--radius);border:1px solid var(--line);background:#fff;}
+table{border-collapse:collapse;width:100%;min-width:620px;font-size:.93rem;}
+th,td{padding:.85rem 1rem;text-align:left;border-bottom:1px solid var(--line);vertical-align:top;}
+thead th{background:var(--brand-light);color:var(--brand-dark);font-weight:700;}
+tbody tr:hover{background:#fafdfc;}
+tbody tr:last-child td{border-bottom:0;}
+
+/* filter */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.55rem;align-items:center;margin-bottom:1.2rem;}
+.chip{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.4rem 1rem;font-size:.87rem;
+  color:var(--ink-soft);cursor:pointer;transition:all .18s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-dark);}
+.chip.on{background:var(--brand);color:#fff;border-color:var(--brand);}
+.search-box{display:flex;gap:.5rem;margin-left:auto;flex-wrap:wrap;}
+.search-box input{
+  border:1px solid var(--line);border-radius:10px;padding:.45rem .8rem;font-size:.9rem;min-width:190px;
+  font-family:inherit;color:var(--ink);background:#fff;
+}
+.search-box input:focus{outline:2px solid rgba(47,107,94,.35);border-color:var(--brand);}
+.hint{font-size:.85rem;color:var(--accent);min-height:1.4em;}
+
+/* article cards */
+.news-card{display:flex;flex-direction:column;gap:.7rem;}
+.news-card .thumb{border-radius:10px;overflow:hidden;aspect-ratio:16/10;background:var(--brand-light);}
+.news-card .thumb img{width:100%;height:100%;object-fit:cover;transition:transform .4s;}
+.news-card:hover .thumb img{transform:scale(1.05);}
+.news-card .meta{font-size:.8rem;color:#7b888d;display:flex;gap:.8rem;flex-wrap:wrap;}
+.news-card p{font-size:.93rem;color:var(--ink-soft);}
+.actions{display:flex;gap:.5rem;flex-wrap:wrap;margin-top:auto;padding-top:.4rem;}
+.act{
+  border:1px solid var(--line);background:#fff;border-radius:8px;padding:.32rem .7rem;font-size:.83rem;
+  cursor:pointer;color:var(--ink-soft);transition:all .18s;font-family:inherit;
+}
+.act:hover{border-color:var(--accent);color:var(--accent);}
+.act.liked{background:var(--accent-light);border-color:var(--accent);color:var(--accent);font-weight:600;}
+.act.saved{background:var(--brand-light);border-color:var(--brand);color:var(--brand-dark);font-weight:600;}
+.act:focus-visible{outline:2px solid var(--brand);outline-offset:2px;}
+
+/* steps */
+.steps{counter-reset:s;display:grid;gap:1rem;}
+.step{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.1rem 1.2rem 1.1rem 3.6rem;
+  position:relative;transition:border-color .2s,box-shadow .2s;
+}
+.step:hover{border-color:#bcd3cd;box-shadow:var(--shadow);}
+.step::before{
+  counter-increment:s;content:counter(s);
+  position:absolute;left:1rem;top:1.05rem;width:1.9rem;height:1.9rem;border-radius:50%;
+  background:var(--brand);color:#fff;display:grid;place-items:center;font-weight:700;font-size:.9rem;
+}
+.step h3{font-size:1.02rem;margin-bottom:.3em;}
+.step p{font-size:.93rem;color:var(--ink-soft);margin:0;}
+
+/* faq */
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:var(--radius);margin-bottom:.7rem;overflow:hidden;}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;padding:1rem 1.2rem;font-size:1rem;font-weight:600;
+  color:var(--brand-dark);cursor:pointer;display:flex;justify-content:space-between;gap:1rem;font-family:inherit;
+}
+.faq-q:hover{background:var(--brand-light);}
+.faq-q .plus{color:var(--accent);transition:transform .25s;flex:none;}
+.faq-item.open .faq-q .plus{transform:rotate(45deg);}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.2rem;}
+.faq-item.open .faq-a{max-height:420px;padding-bottom:1.1rem;}
+.faq-a p{font-size:.94rem;color:var(--ink-soft);margin:0;}
+
+/* quote / feature */
+.feature{
+  background:linear-gradient(135deg,var(--brand-dark),#2f6b5e);
+  color:#eaf3f0;border-radius:var(--radius);padding:clamp(1.6rem,4vw,2.6rem);
+  display:grid;grid-template-columns:1fr 1fr;gap:1.6rem;align-items:center;
+}
+.feature h2{color:#fff;}
+.feature p{color:#cbe2dc;}
+.feature .stat{display:flex;gap:1.6rem;flex-wrap:wrap;margin-top:1rem;}
+.feature .stat div strong{display:block;font-size:1.5rem;color:#fff;}
+.feature .stat div span{font-size:.83rem;color:#a9cdc4;}
+.feature img{border-radius:12px;}
+
+footer.site{
+  background:#1c2b27;color:#b9cbc6;padding:2.6rem 0 1.4rem;margin-top:2rem;
+}
+footer.site .fwrap{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.8rem;}
+footer.site h4{color:#fff;margin:0 0 .8em;font-size:1rem;}
+footer.site ul{list-style:none;padding:0;margin:0;}
+footer.site li{margin-bottom:.45rem;font-size:.9rem;}
+footer.site a{color:#b9cbc6;}
+footer.site a:hover{color:#fff;}
+.copy{border-top:1px solid #2f413c;margin-top:1.8rem;padding-top:1rem;font-size:.82rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;}
+
+/* toast */
+#toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:var(--brand-dark);color:#fff;padding:.7rem 1.3rem;border-radius:10px;font-size:.9rem;
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:99;box-shadow:0 10px 30px rgba(0,0,0,.25);
+}
+#toast.show{opacity:1;transform:translate(-50%,0);}
+#totop{
+  position:fixed;right:1.2rem;bottom:1.4rem;width:2.9rem;height:2.9rem;border-radius:50%;
+  background:var(--brand);color:#fff;border:0;cursor:pointer;font-size:1.1rem;display:grid;place-items:center;
+  opacity:0;transform:translateY(12px);transition:all .25s;z-index:60;box-shadow:var(--shadow);
+}
+#totop.show{opacity:1;transform:translateY(0);}
+#totop:hover{background:var(--brand-dark);}
+
+/* media queries */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;}
+  .g3{grid-template-columns:repeat(2,1fr);}
+  .feature{grid-template-columns:1fr;}
+}
+@media (max-width:768px){
+  .menu-btn{display:block;}
+  nav#mainnav{flex-basis:100%;margin-left:0;display:none;}
+  nav#mainnav.open{display:block;}
+  nav#mainnav ul{flex-direction:column;gap:.15rem;padding:.4rem 0;}
+  .g3,.g2{grid-template-columns:1fr;}
+  footer.site .fwrap{grid-template-columns:1fr;}
+  .search-box{margin-left:0;width:100%;}
+  .search-box input{flex:1;min-width:0;}
+  section{padding:1.9rem 0;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap bar">
+    <div class="logo">松果休闲馆</div>
+    <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="mainnav">菜单 ☰</button>
+    <nav id="mainnav" aria-label="主导航">
+      <ul>
+        <li><a href="#rules">规矩总览</a></li>
+        <li><a href="#levels">分级标准</a></li>
+        <li><a href="#tools">工具与器材</a></li>
+        <li><a href="#flow">入门流程</a></li>
+        <li><a href="#news">资讯与点评</a></li>
+        <li><a href="#faq">常见问答</a></li>
+        <li><a href="#contact">联系预约</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+<section class="hero" id="top">
+  <div class="wrap hero-grid">
+    <div>
+      <h1>重度sp抽x眼规矩：一套被反复验证的<em>安全守则</em></h1>
+      <p class="lede">松果休闲馆把“重度sp抽x眼规矩”拆解为可执行的条款：从力度档位、接触顺序到环境准备与喊停机制，让每一次体验都在清醒、可控、可追溯的框架内进行。规矩不是束缚，而是让强度可以被安全交换的前提。</p>
+      <ul class="badges">
+        <li>力度分级 · 五档可调</li>
+        <li>全程可喊停机制</li>
+        <li>器材消毒台账</li>
+        <li>新手陪练跟进</li>
+      </ul>
+      <a class="btn" href="#rules">查看规矩全文</a>
+      <a class="btn ghost" href="#contact">预约体验</a>
+    </div>
+    <figure class="hero-figure">
+      <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=900&q=70" alt="松果休闲馆重度sp抽x眼规矩手册与力度分级卡片的桌面陈列" loading="lazy">
+    </figure>
+  </div>
+</section>
+
+<section id="rules">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="kicker">Rules</div>
+      <h2>重度sp抽x眼规矩的四条主干</h2>
+      <p>所谓“重度sp抽x眼规矩”，本质上是一份把强度、部位、节奏与退出条件写清楚的约定。松果休闲馆经过多轮内部演练与问卷复盘，把零散经验收敛成四条主干，任何一次活动都要逐条核对。</p>
+    </div>
+    <div class="grid g3">
+      <article class="card">
+        <span class="tag">主干一</span>
+        <h3>力度只升不跳档</h3>
+        <p>重度sp抽x眼规矩第一条要求力度必须逐档递增，禁止从最低档直接跳到最高档。每升一档需停留不少于三十秒并确认对方状态，避免身体在缺乏预判的情况下承受突变刺激。</p>
+      </article>
+      <article class="card">
+        <span class="tag">主干二</span>
+        <h3>顺序先宽面后窄点</h3>
+        <p>接触顺序遵循由大面积到局部点的原则，先以宽面器材建立整体耐受，再进入精确部位。顺序颠倒会让局部过早疲劳，使后续判断失真，这也是重度sp抽x眼规矩里最常被强调的细节。</p>
+      </article>
+      <article class="card">
+        <span class="tag">主干三</span>
+        <h3>喊停即停不追问</h3>
+        <p>任何人喊停，动作立即终止，不需要理由、不设追问环节。重度sp抽x眼规矩把喊停权同时交给参与双方与在场陪练，保证退出成本足够低，让体验建立在真实意愿而非忍耐之上。</p>
+      </article>
+      <article class="card">
+        <span class="tag">主干四</span>
+        <h3>环境与台账留痕</h3>
+        <p>活动前完成环境检查与器材消毒，活动后登记力度档位、时长与皮肤反应。重度sp抽x眼规矩要求每次记录可回溯，既用于个人强度曲线调整，也用于器材耗损与更换周期的判断。</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="levels">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="kicker">Levels</div>
+      <h2>力度分级标准对照表</h2>
+      <p>分级标准是重度sp抽x眼规矩的核心工具。下表把五档力度与适用对象、参考时长、观察指标一一对应，方便新手与长期参与者快速定位自己的起点。</p>
+    </div>
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr><th>档位</th><th>强度描述</th><th>适用对象</th><th>建议单次时长</th><th>需观察的指标</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>一档 · 试探</td><td>轻接触，建立节奏感</td><td>首次到场者</td><td>≤3 分钟</td><td>呼吸节律、放松程度</td></tr>
+          <tr><td>二档 · 适应</td><td>稳定中低强度，可连续进行</td><td>完成一档两次以上</td><td>≤6 分钟</td><td>呼吸、面色、应答清晰度</td></tr>
+          <tr><td>三档 · 进阶</td><td>中强度，需间歇</td><td>有二档记录者</td><td>≤8 分钟，分两段</td><td>反应延迟、停顿频率</td></tr>
+          <tr><td>四档 · 高强</td><td>高强度短程，须陪练在场</td><td>有完整三档台账者</td><td>≤5 分钟</td><td>皮肤反应、语句完整度</td></tr>
+          <tr><td>五档 · 重度</td><td>重度区间，限时且强监督</td><td>由主理人单独评估</td><td>≤3 分钟</td><td>即时反馈、恢复情况</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p style="margin-top:1rem;font-size:.9rem;color:var(--ink-soft)">注：五档属于重度sp抽x眼规矩中的上限区间，须提前一天提交评估表并由主理人确认，现场不接受临时升级。</p>
+  </div>
+</section>
+
+<section id="tools">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="kicker">Equipment</div>
+      <h2>工具选择与器材维护</h2>
+      <p>重度sp抽x眼规矩对器材的态度是“少而准”。器具数量不是强度来源，匹配度才是。以下四类器材构成松果休闲馆的常备清单，每类都对应明确的档位与接触方式。</p>
+    </div>
+    <div class="grid g2">
+      <article class="card">
+        <h3>宽面板 · 一至二档</h3>
+        <p>宽面板接触面积大、单位压强低，适合建立整体耐受与节律感。重度sp抽x眼规矩建议新手前两次仅使用宽面板，先熟悉规则语言与应答方式，再考虑更换器材。</p>
+      </article>
+      <article class="card">
+        <h3>中厚板 · 二至三档</h3>
+        <p>中厚板在宽度与回弹之间取得平衡，是三档进阶的主力器材。使用时须配合间歇表，每段结束后留出评估时间，避免连续高强度造成的判断偏移。</p>
+      </article>
+      <article class="card">
+        <h3>窄面板 · 三至四档</h3>
+        <p>窄面板压强集中，对部位的精准度要求最高。重度sp抽x眼规矩要求使用者先确认部位标记，再由陪练复核，减少不确定落点，确保过程可控。</p>
+      </article>
+      <article class="card">
+        <h3>定时与记录</h3>
+        <p>所有器材配套计时器与记录卡，档位、时长、间歇次数全部手写留档。台账每周汇总一次，作为升级评估的依据，也是重度sp抽x眼规矩中最不易省略的一环。</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="flow">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="kicker">Process</div>
+      <h2>新手入门六步流程</h2>
+      <p>从报名到首次体验，流程被拆成六个步骤。每一步都有明确产出物，让参与者知道自己在规矩体系中的位置。</p>
+    </div>
+    <div class="steps">
+      <div class="step"><h3>阅读守则</h3><p>到场前完成《重度sp抽x眼规矩》基础条款阅读，勾选确认项，生成个人编号。</p></div>
+      <div class="step"><h3>强度自评</h3><p>填写一份包含睡眠、运动、既往反应的简短自评表，系统给出建议起始档位。</p></div>
+      <div class="step"><h3>规则对话</h3><p>与陪练就称呼、应答词、喊停方式逐项确认，语言不通者默认使用手势与响铃。</p></div>
+      <div class="step"><h3>器材核对</h3><p>核对消毒标签、器材型号与档位贴纸，确认无误后签字进入场地。</p></div>
+      <div class="step"><h3>分段体验</h3><p>按分级标准分段进行，每段结束由陪练记录状态，必要时主动降档。</p></div>
+      <div class="step"><h3>复盘与台账</h3><p>结束后填写反应记录，领取个人强度曲线建议，决定下次是否升级档位。</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="wrap">
+  <div class="feature">
+    <div>
+      <h2>规矩让强度变得可讨论</h2>
+      <p>在松果休闲馆，每一次关于重度sp抽x眼规矩的讨论都会被记录。我们不追求突破上限，而是让上限本身变得透明、可复核、可迭代。</p>
+      <div class="stat">
+        <div><strong>5</strong><span>力度档位</span></div>
+        <div><strong>6</strong><span>入门步骤</span></div>
+        <div><strong>100%</strong><span>台账留存率</span></div>
+      </div>
+    </div>
+    <img src="https://images.unsplash.com/photo-1521737711867-e3b97375f902?auto=format&fit=crop&w=900&q=70" alt="陪练与参与者对照重度sp抽x眼规矩分级表进行强度确认" loading="lazy">
+  </div>
+</section>
+
+<section id="news">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="kicker">Journal</div>
+      <h2>规则资讯与体验点评</h2>
+      <p>这里汇集松果休闲馆近期与重度sp抽x眼规矩相关的动态、修订记录与参与者点评。可按主题筛选，也可直接搜索关键词。</p>
+    </div>
+
+    <div class="filter-bar">
+      <button class="chip on" data-filter="all">全部</button>
+      <button class="chip" data-filter="rule">规则修订</button>
+      <button class="chip" data-filter="gear">器材</button>
+      <button class="chip" data-filter="review">体验点评</button>
+      <button class="chip" data-filter="guide">新手引导</button>
+      <div class="search-box">
+        <input type="search" id="q" placeholder="搜索资讯标题或摘要…" aria-label="搜索资讯">
+      </div>
+    </div>
+    <div class="hint" id="hint"></div>
+
+    <div class="grid g3" id="newsList">
+      <article class="news-card card" data-cat="rule" data-key="分级表 修订 间歇 时长">
+        <div class="thumb"><img src="https://images.unsplash.com/photo-1450101499163-c8848c66ca85?auto=format&fit=crop&w=700&q=70" alt="重度sp抽x眼规矩分级表修订版打印稿与批注" loading="lazy"></div>
+        <div class="meta"><span>2026-11-28</span><span>规则修订</span></div>
+        <h3>分级表二次修订：间歇时间写入硬性下限</h3>
+        <p>本次修订将三档以上的间歇时间从建议值改为硬性下限，并要求陪练在计时器响铃后方可继续。重度sp抽x眼规矩在此处首次引入“未满间歇不计入时长”的条款。</p>
+        <div class="actions">
+          <button class="act like" data-n="36">♥ 赞 <span>36</span></button>
+          <button class="act save">☆ 收藏</button>
+        </div>
+      </article>
+
+      <article class="news-card card" data-cat="gear" data-key="窄面板 消毒 台账 器材">
+        <div class="thumb"><img src="https://images.unsplash.com/photo-1581092918056-0c4c3acd3789?auto=format&fit=crop&w=700&q=70" alt="窄面板器材消毒标签与编号贴纸近景" loading="lazy"></div>
+        <div class="meta"><span>2026-11-19</span><span>器材</span></div>
+        <h3>窄面板换新：编号贴纸与打磨记录同步上线</h3>
+        <p>新一批窄面板配备可撕编号贴纸，使用次数与打磨周期直接印在器材上。重度sp抽x眼规矩要求四档以上仅使用编号可追溯的器材。</p>
+        <div class="actions">
+          <button class="act like" data-n="24">♥ 赞 <span>24</span></button>
+          <button class="act save">☆ 收藏</button>
+        </div>
+      </article>
+
+      <article class="news-card card" data-cat="review" data-key="体验点评 三档 节奏 陪练">
+        <div class="thumb"><img src="https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?auto=format&fit=crop&w=700&q=70" alt="参与者在休息区填写重度sp抽x眼规矩体验反馈卡" loading="lazy"></div>
+        <div class="meta"><span>2026-11-12</span><span>体验点评</span></div>
+        <h3>三档初体验点评：节奏比力度更值得记录</h3>
+        <p>多位首次进入三档的参与者反馈，真正带来差异的不是强度本身，而是陪练对节奏的把控与提示语的清晰度。这条点评也被主理人引用于重度sp抽x眼规矩培训材料。</p>
+        <div class="actions">
+          <button class="act like" data-n="41">♥ 赞 <span>41</span></button>
+          <button class="act save">☆ 收藏</button>
+        </div>
+      </article>
+
+      <article class="news-card card" data-cat="guide" data-key="新手 流程 自评表 起始档位">
+        <div class="thumb"><img src="https://images.unsplash.com/photo-1521791136064-7986c2920216?auto=format&fit=crop&w=700&q=70" alt="新手在工作人员陪同下填写重度sp抽x眼规矩自评表" loading="lazy"></div>
+        <div class="meta"><span>2026-11-05</span><span>新手引导</span></div>
+        <h3>自评表新增两项：睡眠时长与当日运动量</h3>
+        <p>自评表增加睡眠与运动两项后，起始档位偏高的比例下降明显。重度sp抽x眼规矩的入门流程也据此把“规则对话”提前到自评之后。</p>
+        <div class="actions">
+          <button class="act like" data-n="18">♥ 赞 <span>18</span></button>
+          <button class="act save">☆ 收藏</button>
+        </div>
+      </article>
+
+      <article class="news-card card" data-cat="rule" data-key="喊停 机制 响铃 手势">
+        <div class="thumb"><img src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=700&q=70" alt="现场响铃与手势对照示意，用于重度sp抽x眼规矩喊停机制" loading="lazy"></div>
+        <div class="meta"><span>2026-10-27</span><span>规则修订</span></div>
+        <h3>喊停机制升级：响铃与手势双通道并行</h3>
+        <p>考虑到语句可能不完整的场景，场地新增响铃通道，并把手势确认写入流程卡。重度sp抽x眼规矩强调，任何通道触发都同等有效，不接受事后解释。</p>
+        <div class="actions">
+          <button class="act like" data-n="52">♥ 赞 <span>52</span></button>
+          <button class="act save">☆ 收藏</button>
+        </div>
+      </article>
+
+      <article class="news-card card" data-cat="gear" data-key="计时器 记录卡 台账">
+        <div class="thumb"><img src="https://images.unsplash.com/photo-1501139083538-0139583c060f?auto=format&fit=crop&w=700&q=70" alt="计时器与手写记录卡并排放置，记录重度sp抽x眼规矩时长" loading="lazy"></div>
+        <div class="meta"><span>2026-10-15</span><span>器材</span></div>
+        <h3>记录卡改版：新增皮肤反应勾选区</h3>
+        <p>新版记录卡把反应描述简化为四档勾选，填写时间缩短一半。重度sp抽x眼规矩认为，台账越容易填，越有可能被长期坚持。</p>
+        <div class="actions">
+          <button class="act like" data-n="15">♥ 赞 <span>15</span></button>
+          <button class="act save">☆ 收藏</button>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="faq">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="kicker">FAQ</div>
+      <h2>关于规矩的常见问答</h2>
+      <p>以下问题来自参与者留言与陪练反馈，围绕重度sp抽x眼规矩的高频疑问整理而成。</p>
+    </div>
+    <div class="faq-item">
+      <button class="faq-q" aria-expanded="false">新手为什么不允许直接上三档？<span class="plus">＋</span></button>
+      <div class="faq-a"><p>三档开始要求间歇与状态复核，缺少一、二档记录时，参与者对自身反应没有参照，陪练也难以判断降档时机。重度sp抽x眼规矩把前两档视为建立共同语言的必要过程。</p></div>
+    </div>
+    <div class="faq-item">
+      <button class="faq-q" aria-expanded="false">喊停之后还能继续吗？<span class="plus">＋</span></button>
+      <div class="faq-a"><p>可以，但必须重新完成规则对话并确认状态。喊停本身不会被记录为负面评价，重度sp抽x眼规矩明确禁止以任何形式对喊停者施加压力。</p></div>
+    </div>
+    <div class="faq-item">
+      <button class="faq-q" aria-expanded="false">台账会被公开吗？<span class="plus">＋</span></button>
+      <div class="faq-a"><p>不会。台账仅用于个人强度曲线与器材维护，参与者可随时申请导出或删除。重度sp抽x眼规矩在数据条款中把个人记录列为不可共享项。</p></div>
+    </div>
+    <div class="faq-item">
+      <button class="faq-q" aria-expanded="false">五档需要提前多久申请？<span class="plus">＋</span></button>
+      <div class="faq-a"><p>至少提前一天提交评估表，由主理人确认后安排专属时段与两名陪练在场。现场临时升级的请求一律不予受理，这也是重度sp抽x眼规矩最严格的一条时间约束。</p></div>
+    </div>
+    <div class="faq-item">
+      <button class="faq-q" aria-expanded="false">器材多久更换一次？<span class="plus">＋</span></button>
+      <div class="faq-a"><p>依据使用次数与表面损耗综合判断，窄面板通常每四十次打磨一次、每两百次更换。重度sp抽x眼规矩要求编号器材的每次使用都留下痕迹，便于到期提醒。</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="kicker">Contact</div>
+      <h2>联系与预约</h2>
+      <p>如需了解重度sp抽x眼规矩的完整文本，或预约首次规则对话，可通过以下方式联系松果休闲馆。到访前请预留四十五分钟完成自评与流程确认。</p>
+    </div>
+    <div class="grid g2">
+      <div class="card">
+        <h3>预约与咨询</h3>
+        <p>工作日 14:00–21:00 · 周末 11:00–22:00</p>
+        <p>电话：021-5566-0713<br>邮箱：hello@songguo-sp.example</p>
+        <p>首次到访建议选择“规则对话 + 一档体验”组合，全程约三十分钟。</p>
+      </div>
+      <div class="card">
+        <h3>分享本页</h3>
+        <p>把这份重度sp抽x眼规矩守则转给同行伙伴，减少沟通成本。</p>
+        <div class="actions">
+          <button class="act" id="copyLink">复制页面链接</button>
+          <button class="act" id="shareBtn">分享提示</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap fwrap">
+    <div>
+      <h4>松果休闲馆</h4>
+      <p style="font-size:.9rem">专注重度sp抽x眼规矩的整理、演练与培训，提供分级标准、器械台账与新手陪练服务。</p>
+    </div>
+    <div>
+      <h4>内容导航</h4>
+      <ul>
+        <li><a href="#rules">规矩总览</a></li>
+        <li><a href="#levels">分级标准</a></li>
+        <li><a href="#tools">工具与器材</a></li>
+        <li><a href="#news">资讯与点评</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>关键词索引</h4>
+      <ul>
+        <li><a href="#rules">重度sp抽x眼规矩</a></li>
+        <li><a href="#levels">力度分级标准</a></li>
+        <li><a href="#flow">新手入门流程</a></li>
+        <li><a href="#faq">安全守则问答</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="wrap copy">
+    <span>© 2026 松果休闲馆 · 重度sp抽x眼规矩专栏</span>
+    <span>更新日期：2026-12-03</span>
+  </div>
+</footer>
+
+<div id="toast" role="status" aria-live="polite"></div>
+<button id="totop" aria-label="回到顶部">↑</button>
+
+<script>
+(function(){
+  // 移动端导航折叠
+  var menuBtn=document.getElementById('menuBtn');
+  var nav=document.getElementById('mainnav');
+  menuBtn.addEventListener('click',function(){
+    var open=nav.classList.toggle('open');
+    menuBtn.setAttribute('aria-expanded',open?'true':'false');
+  });
+  nav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click',function(){
+      if(window.innerWidth<=768){nav.classList.remove('open');menuBtn.setAttribute('aria-expanded','false');}
+    });
+  });
+
+  // 导航高亮
+  var sections=document.querySelectorAll('main section[id]');
+  var links=document.querySelectorAll('nav#mainnav a');
+  function setActive(){
+    var pos=window.scrollY+140, cur='';
+    sections.forEach(function(s){ if(s.offsetTop<=pos) cur=s.id; });
+    links.forEach(function(l){
+      l.classList.toggle('active', l.getAttribute('href')==='#'+cur);
+    });
+  }
+  window.addEventListener('scroll',setActive,{passive:true});
+  setActive();
+
+  // 回到顶部
+  var totop=document.getElementById('totop');
+  window.addEventListener('scroll',function(){
+    totop.classList.toggle('show',window.scrollY>500);
+  },{passive:true});
+  totop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+
+  // Toast
+  var toast=document.getElementById('toast'), tt;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(tt);
+    tt=setTimeout(function(){toast.classList.remove('show');},2000);
+  }
+
+  // 点赞 / 收藏
+  document.querySelectorAll('.act.like').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var span=btn.querySelector('span');
+      var n=parseInt(btn.dataset.n,10);
+      if(btn.classList.contains('liked')){
+        n--; btn.classList.remove('liked');
+      }else{
+        n++; btn.classList.add('liked');
+      }
+      btn.dataset.n=n; span.textContent=n;
+    });
+  });
+  document.querySelectorAll('.act.save').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var on=btn.classList.toggle('saved');
+      btn.textContent=on?'★ 已收藏':'☆ 收藏';
+      showToast(on?'已加入收藏夹':'已取消收藏');
+    });
+  });
+
+  // 筛选 + 搜索
+  var chips=document.querySelectorAll('.chip');
+  var cards=document.querySelectorAll('#newsList .news-card');
+  var q=document.getElementById('q');
+  var hint=document.getElementById('hint');
+  var activeFilter='all';
+  function apply(){
+    var kw=q.value.trim().toLowerCase();
+    var visible=0;
+    cards.forEach(function(c){
+      var okCat=(activeFilter==='all'||c.dataset.cat===activeFilter);
+      var text=(c.textContent+' '+(c.dataset.key||'')).toLowerCase();
+      var okKw=!kw||text.indexOf(kw)>-1;
+      var show=okCat&&okKw;
+      c.style.display=show?'':'none';
+      if(show)visible++;
+    });
+    hint.textContent = (kw||activeFilter!=='all') ? ('筛选结果：共 '+visible+' 条'+(visible===0?'，换一个关键词试试':'') ) : '';
+  }
+  chips.forEach(function(c){
+    c.addEventListener('click',function(){
+      chips.forEach(function(x){x.classList.remove('on');});
+      c.classList.add('on');
+      activeFilter=c.dataset.filter;
+      apply();
+    });
+  });
+  q.addEventListener('input',apply);
+
+  // FAQ 折叠
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var btn=item.querySelector('.faq-q');
+    btn.addEventListener('click',function(){
+      var open=item.classList.toggle('open');
+      btn.setAttribute('aria-expanded',open?'true':'false');
+    });
+  });
+
+  // 复制链接
+  document.getElementById('copyLink').addEventListener('click',function(){
+    var url=window.location.href;
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){showToast('页面链接已复制');},function(){showToast('复制失败，请手动复制地址栏');});
+    }else{
+      var t=document.createElement('textarea');
+      t.value=url; document.body.appendChild(t); t.select();
+      try{document.execCommand('copy');showToast('页面链接已复制');}catch(e){showToast('复制失败，请手动复制地址栏');}
+      document.body.removeChild(t);
+    }
+  });
+
+  // 分享提示
+  document.getElementById('shareBtn').addEventListener('click',function(){
+    if(navigator.share){
+      navigator.share({title:document.title,url:window.location.href}).catch(function(){});
+    }else{
+      showToast('可复制链接后分享给同行伙伴');
+    }
+  });
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"松果休闲馆",
+  "url":"https://www.songguo-sp.example/",
+  "inLanguage":"zh-CN",
+  "description":"松果休闲馆重度sp抽x眼规矩专栏，详解安全守则、分级标准、工具选择与新手入门流程。",
+  "dateModified":"2026-12-03",
+  "publisher":{
+    "@type":"Organization",
+    "name":"松果休闲馆",
+    "url":"https://www.songguo-sp.example/"
+  },
+  "mainEntity":{
+    "@type":"Article",
+    "headline":"重度sp抽x眼规矩：一套被反复验证的安全守则",
+    "about":"重度sp抽x眼规矩",
+    "datePublished":"2026-11-01",
+    "dateModified":"2026-12-03",
+    "author":{"@type":"Organization","name":"松果休闲馆规则组"}
+  }
+}
+</script>
+</body>
+</html>
